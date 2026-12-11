@@ -18,4 +18,9 @@ fi
 yarn build
 cp FORK_README.md dist/README.md
 cd dist
-npm publish --access public "$@"
+# Versions like 0.28.1-cleanui.1 are prereleases, which npm won't tag `latest` implicitly.
+# Default to `latest` so plain installs get the fork; pass --tag to override.
+case " $* " in
+  *" --tag "*|*" --tag="*) npm publish --access public "$@" ;;
+  *) npm publish --access public --tag latest "$@" ;;
+esac
