@@ -1,7 +1,7 @@
 {
-  "name": "@nozbe/watermelondb",
+  "name": "@cleanui/watermelondb",
   "description": "Build powerful React Native and React web apps that scale from hundreds to tens of thousands of records and remain fast",
-  "version": "0.28.1-0",
+  "version": "0.28.1-cleanui.1",
   "engines": {
     "node": ">=18"
   },
@@ -11,6 +11,7 @@
     "dev": "NODE_ENV=development node ./scripts/make.mjs",
     "dev:native": "react-native start",
     "release": "node ./scripts/release.mjs",
+    "publish:fork": "./scripts/publish-fork.sh",
     "prettier": "prettier --write src docs-website/src",
     "flow": "flow check --color always",
     "eslint": "eslint ./src -c ./.eslintrc.js --cache --cache-location ./.cache/.eslintcache",
@@ -36,8 +37,8 @@
   },
   "types": "src/index.d.ts",
   "author": "@Nozbe",
-  "homepage": "https://github.com/Nozbe/WatermelonDB#readme",
-  "bugs": "https://github.com/Nozbe/WatermelonDB/issues",
+  "homepage": "https://github.com/cleanui-dev/WatermelonDB/tree/cleanui#readme",
+  "bugs": "https://github.com/cleanui-dev/WatermelonDB/issues",
   "license": "MIT",
   "keywords": [
     "database",
@@ -58,7 +59,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Nozbe/WatermelonDB.git"
+    "url": "https://github.com/cleanui-dev/WatermelonDB.git"
   },
   "dependencies": {
     "@babel/runtime": "7.26.0",
