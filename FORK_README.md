@@ -1,4 +1,4 @@
-# @cleanui/watermelondb
+# @cleanuidev/watermelondb
 
 > **This is an unofficial fork of [WatermelonDB](https://github.com/Nozbe/WatermelonDB) by
 > [Nozbe](https://github.com/Nozbe). We are not the authors of WatermelonDB.**
@@ -29,7 +29,7 @@ Once the official `@nozbe/watermelondb` package includes these fixes, switch bac
 Install it under the original package name, so your imports (and the original docs) work unchanged:
 
 ```sh
-npm install @nozbe/watermelondb@npm:@cleanui/watermelondb
+npm install @nozbe/watermelondb@npm:@cleanuidev/watermelondb
 ```
 
 Then follow the [original installation guide](https://watermelondb.dev/docs/Installation).

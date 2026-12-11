@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds and publishes @cleanui/watermelondb to npm (fork-only, not part of upstream)
+# Builds and publishes @cleanuidev/watermelondb to npm (fork-only, not part of upstream)
 # Usage: ./scripts/publish-fork.sh [--dry-run] [--tag next]
 set -e
 
