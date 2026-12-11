@@ -1,5 +1,5 @@
 {
-  "name": "@cleanuidev/watermelondb",
+  "name": "@cleanui/watermelondb",
   "description": "Build powerful React Native and React web apps that scale from hundreds to tens of thousands of records and remain fast",
   "version": "0.28.1-cleanui.1",
   "engines": {
@@ -37,6 +37,7 @@
   },
   "types": "src/index.d.ts",
   "author": "@Nozbe",
+  "contributors": ["cleanuidev (fork maintainer)"],
   "homepage": "https://github.com/cleanui-dev/WatermelonDB/tree/cleanui#readme",
   "bugs": "https://github.com/cleanui-dev/WatermelonDB/issues",
   "license": "MIT",
