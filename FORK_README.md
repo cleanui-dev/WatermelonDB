@@ -3,6 +3,7 @@
 > **This is an unofficial fork of [WatermelonDB](https://github.com/Nozbe/WatermelonDB) by
 > [Nozbe](https://github.com/Nozbe). We are not the authors of WatermelonDB.**
 > All credit goes to the original authors and contributors.
+> This package is not affiliated with, endorsed by, or supported by Nozbe.
 
 This fork only contains fixes so WatermelonDB works with the latest React Native and Expo
 (React Native 0.88 / New Architecture, Expo SDK 58). We made it for our own projects.
